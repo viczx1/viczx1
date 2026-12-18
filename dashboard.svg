@@ -8,12 +8,12 @@
 <linearGradient id="fback" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3B03A"/><stop offset="1" stop-color="#B98219"/></linearGradient>
 <linearGradient id="ffront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE99B"/><stop offset="1" stop-color="#F2B93E"/></linearGradient>
 <linearGradient id="blueb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9D7FF"/><stop offset="0.5" stop-color="#3C8EDD"/><stop offset="0.5" stop-color="#1B6DC6"/><stop offset="1" stop-color="#4DA0EA"/></linearGradient>
-<linearGradient id="cli" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14508C"/><stop offset="1" stop-color="#092247"/></linearGradient>
-<linearGradient id="hdr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C86C8"/><stop offset="0.5" stop-color="#1F5E9E"/><stop offset="0.5" stop-color="#184E88"/><stop offset="1" stop-color="#20609F"/></linearGradient>
-<linearGradient id="lpanel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2468A8"/><stop offset="1" stop-color="#0F3B6E"/></linearGradient>
+<linearGradient id="cli" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F86A8" stop-opacity="0.62"/><stop offset="1" stop-color="#0F4966" stop-opacity="0.78"/></linearGradient>
+<linearGradient id="hdr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5AA8D0" stop-opacity="0.85"/><stop offset="0.5" stop-color="#2E7FAA" stop-opacity="0.85"/><stop offset="0.5" stop-color="#256F98" stop-opacity="0.85"/><stop offset="1" stop-color="#2F82AC" stop-opacity="0.85"/></linearGradient>
+<linearGradient id="lpanel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E86B8" stop-opacity="0.62"/><stop offset="1" stop-color="#145070" stop-opacity="0.78"/></linearGradient>
 <linearGradient id="rowsel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5BA4EA"/><stop offset="1" stop-color="#2A72C4"/></linearGradient>
-<linearGradient id="tabon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B9BD8"/><stop offset="1" stop-color="#1F5E9E"/></linearGradient>
-<linearGradient id="taboff" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A6AAA"/><stop offset="1" stop-color="#143E70"/></linearGradient>
+<linearGradient id="tabon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EC0E4"/><stop offset="1" stop-color="#2F86B4"/></linearGradient>
+<linearGradient id="taboff" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E8FB5" stop-opacity="0.8"/><stop offset="1" stop-color="#1B6086" stop-opacity="0.85"/></linearGradient>
 <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3C7C96" stop-opacity="0.78"/><stop offset="1" stop-color="#0E3F55" stop-opacity="0.88"/></linearGradient>
 <linearGradient id="gad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4F8FAE" stop-opacity="0.70"/><stop offset="1" stop-color="#16506C" stop-opacity="0.82"/></linearGradient>
 <linearGradient id="task" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4C5E70"/><stop offset="0.12" stop-color="#1D2733"/><stop offset="0.5" stop-color="#0B1118"/><stop offset="1" stop-color="#05080C"/></linearGradient>
@@ -48,7 +48,7 @@
 <circle cx="118" cy="72" r="7" fill="#2A8BD8"/><text x="132" y="77" font-size="13" fill="#1B2B3A">https://github.com/viczx1</text>
 <rect x="596" y="59" width="170" height="26" rx="3" fill="#fff" stroke="#2A4A68"/><text x="608" y="77" font-size="13" fill="#8A97A6" font-style="italic">Search GitHub</text>
 <circle cx="746" cy="71" r="6" fill="none" stroke="#3A70C0" stroke-width="2"/><path d="M750 76 l5 5" stroke="#3A70C0" stroke-width="2.4"/>
-<rect x="28" y="94" width="744" height="448" fill="url(#cli)" stroke="#06152B"/>
+<rect x="28" y="94" width="744" height="448" fill="url(#cli)" stroke="#0A2A3A" stroke-opacity="0.8"/>
 <rect x="28" y="94" width="744" height="40" fill="url(#hdr)"/><line x1="28" y1="134" x2="772" y2="134" stroke="#0A2A52"/>
 <text x="44" y="121" font-size="20" font-weight="700" fill="#fff">GitHub</text>
 <text x="148" y="120" font-size="14" fill="#E6F2FF">Home</text>
@@ -84,37 +84,37 @@
 <line x1="348" y1="243" x2="348" y2="261" stroke="#7DB4E8" stroke-opacity="0.6"/>
 <line x1="588" y1="243" x2="588" y2="261" stroke="#7DB4E8" stroke-opacity="0.6"/>
 <line x1="668" y1="243" x2="668" y2="261" stroke="#7DB4E8" stroke-opacity="0.6"/>
-<rect x="208" y="266" width="556" height="26" fill="url(#rowsel)"/><line x1="208" y1="292" x2="764" y2="292" stroke="#2A5A8F" stroke-opacity="0.7"/>
+<rect x="208" y="266" width="556" height="26" fill="url(#rowsel)" fill-opacity="0.95"/><line x1="208" y1="292" x2="764" y2="292" stroke="#2A5A8F" stroke-opacity="0.7"/>
 <rect x="214" y="270" width="22" height="17" rx="2.5" fill="#F2C34B" stroke="#9A7014" stroke-width="0.8"/><rect x="215" y="271" width="20" height="6" rx="2" fill="#fff" fill-opacity="0.45"/><circle cx="232" cy="285" r="5" fill="#2F8FE0" stroke="#fff" stroke-width="0.9"/>
 <text x="242" y="284" font-size="13" fill="#fff">viczx-sculpt</text>
 <text x="356" y="284" font-size="12.5" fill="#DCEBFA">Text-to-3D engine for AI agents</text>
 <text x="596" y="284" font-size="12.5" fill="#DCEBFA">Rust</text>
 <text x="676" y="284" font-size="12.5" fill="#DCEBFA">GPL-3.0</text>
-<rect x="208" y="293" width="556" height="26" fill="#0F3D6E"/><line x1="208" y1="319" x2="764" y2="319" stroke="#2A5A8F" stroke-opacity="0.7"/>
+<rect x="208" y="293" width="556" height="26" fill="#2A7AA0" fill-opacity="0.45"/><line x1="208" y1="319" x2="764" y2="319" stroke="#2A5A8F" stroke-opacity="0.7"/>
 <rect x="214" y="297" width="22" height="17" rx="2.5" fill="#F2C34B" stroke="#9A7014" stroke-width="0.8"/><rect x="215" y="298" width="20" height="6" rx="2" fill="#fff" fill-opacity="0.45"/><circle cx="232" cy="312" r="5" fill="#2DAA5C" stroke="#fff" stroke-width="0.9"/>
 <text x="242" y="311" font-size="13" fill="#fff">OpsLens</text>
 <text x="356" y="311" font-size="12.5" fill="#DCEBFA">17M-param log-analysis LLM</text>
 <text x="596" y="311" font-size="12.5" fill="#DCEBFA">Python</text>
 <text x="676" y="311" font-size="12.5" fill="#DCEBFA">MIT</text>
-<rect x="208" y="320" width="556" height="26" fill="#0C3260"/><line x1="208" y1="346" x2="764" y2="346" stroke="#2A5A8F" stroke-opacity="0.7"/>
+<rect x="208" y="320" width="556" height="26" fill="#1B6488" fill-opacity="0.45"/><line x1="208" y1="346" x2="764" y2="346" stroke="#2A5A8F" stroke-opacity="0.7"/>
 <rect x="214" y="324" width="22" height="17" rx="2.5" fill="#F2C34B" stroke="#9A7014" stroke-width="0.8"/><rect x="215" y="325" width="20" height="6" rx="2" fill="#fff" fill-opacity="0.45"/><circle cx="232" cy="339" r="5" fill="#E8872A" stroke="#fff" stroke-width="0.9"/>
 <text x="242" y="338" font-size="13" fill="#fff">skillmaxxing</text>
 <text x="356" y="338" font-size="12.5" fill="#DCEBFA">Offline speaking + interview coach</text>
 <text x="596" y="338" font-size="12.5" fill="#DCEBFA">JavaScript</text>
 <text x="676" y="338" font-size="12.5" fill="#DCEBFA">-</text>
-<rect x="208" y="347" width="556" height="26" fill="#0F3D6E"/><line x1="208" y1="373" x2="764" y2="373" stroke="#2A5A8F" stroke-opacity="0.7"/>
+<rect x="208" y="347" width="556" height="26" fill="#2A7AA0" fill-opacity="0.45"/><line x1="208" y1="373" x2="764" y2="373" stroke="#2A5A8F" stroke-opacity="0.7"/>
 <rect x="214" y="351" width="22" height="17" rx="2.5" fill="#F2C34B" stroke="#9A7014" stroke-width="0.8"/><rect x="215" y="352" width="20" height="6" rx="2" fill="#fff" fill-opacity="0.45"/><circle cx="232" cy="366" r="5" fill="#8E5FE0" stroke="#fff" stroke-width="0.9"/>
 <text x="242" y="365" font-size="13" fill="#fff">IndicMaxxer</text>
 <text x="356" y="365" font-size="12.5" fill="#DCEBFA">Indic language AI</text>
 <text x="596" y="365" font-size="12.5" fill="#DCEBFA">Jupyter</text>
 <text x="676" y="365" font-size="12.5" fill="#DCEBFA">-</text>
-<rect x="208" y="374" width="556" height="26" fill="#0C3260"/><line x1="208" y1="400" x2="764" y2="400" stroke="#2A5A8F" stroke-opacity="0.7"/>
+<rect x="208" y="374" width="556" height="26" fill="#1B6488" fill-opacity="0.45"/><line x1="208" y1="400" x2="764" y2="400" stroke="#2A5A8F" stroke-opacity="0.7"/>
 <rect x="214" y="378" width="22" height="17" rx="2.5" fill="#F2C34B" stroke="#9A7014" stroke-width="0.8"/><rect x="215" y="379" width="20" height="6" rx="2" fill="#fff" fill-opacity="0.45"/><circle cx="232" cy="393" r="5" fill="#8E5FE0" stroke="#fff" stroke-width="0.9"/>
 <text x="242" y="392" font-size="13" fill="#fff">IndicMaxxer-2Bv1</text>
 <text x="356" y="392" font-size="12.5" fill="#DCEBFA">Indic language AI, v1</text>
 <text x="596" y="392" font-size="12.5" fill="#DCEBFA">Jupyter</text>
 <text x="676" y="392" font-size="12.5" fill="#DCEBFA">-</text>
-<rect x="208" y="414" width="556" height="120" rx="4" fill="#0A2A52" fill-opacity="0.8" stroke="#3B78B8"/>
+<rect x="208" y="414" width="556" height="120" rx="4" fill="#0E4A66" fill-opacity="0.5" stroke="#8CCBE8" stroke-opacity="0.6"/>
 <g transform="translate(222 430) scale(1.0)">
 <path d="M0 8 q0 -6 6 -6 h18 l6 6 h28 q6 0 6 6 v34 q0 6 -6 6 h-52 q-6 0 -6 -6z" fill="url(#fback)" stroke="#9A7014" stroke-width="0.8"/>
 <g transform="rotate(-3 32 24)"><rect x="9" y="9" width="44" height="32" rx="2" fill="#fff" stroke="#B5B5B5" stroke-width="0.7"/><rect x="14" y="16" width="30" height="2" fill="#9DB8D6"/><rect x="14" y="22" width="26" height="2" fill="#9DB8D6"/><rect x="14" y="28" width="30" height="2" fill="#9DB8D6"/></g>
